@@ -70,3 +70,10 @@
 ## 许可
 
 本仓库内容保留所有权利，详见 [LICENSE](LICENSE)。软件本身不开源、不提供源代码下载。
+
+## 社群入口
+
+想一起交流 AI 做软件、做视频、搞自动化的，来讨论区留言，我拉你进社群。
+
+讨论区：https://github.com/haichaoer/yunsheng/discussions
+
