@@ -1,0 +1,31 @@
+# 防止误传内部文件
+config.json
+config*.json
+*.lic
+*.pem
+keys/
+logs/
+cache/
+voices/
+_internal/
+voice_engine/
+payload/
+__pycache__/
+*.pyc
+*.pyd
+*.pdb
+*.exe
+
+# 内部与客户资料
+授权记录*.csv
+软著材料/
+内部培训/
+商业资料/
+归档_旧资料_20261130/
+客户教程/
+宣传资料/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
